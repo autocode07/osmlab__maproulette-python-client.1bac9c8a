@@ -56,10 +56,6 @@ class MapRouletteServer:
         :param params: the parameters that pertain to the request (optional)
         :returns: a JSON object containing the API response
         """
-        response = self.session.get(
-            self.url + endpoint,
-            params=params
-        )
         try:
             response.raise_for_status()
         except requests.exceptions.HTTPError as e:
